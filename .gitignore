@@ -1,0 +1,29 @@
+# Data files
+train.csv
+test.csv
+sample_submission.csv
+submission.csv
+model_comparison.csv
+
+# Local notebook/runtime artifacts
+.ipynb_checkpoints/
+.jupyter_runtime/
+
+# Temporary helper files
+build_heart_disease_notebook.py
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
